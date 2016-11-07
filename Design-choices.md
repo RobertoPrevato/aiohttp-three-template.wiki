@@ -8,3 +8,6 @@ A new implementation of authentication and authorization strategies was preferre
 
 ## Why not Babel?
 The recognized standard to implement localization in Python application is using [Babel](http://babel.pocoo.org). However, using Babel requires knowledge that is outside of the scope of this project template (extraction, compilation, babel.cfg, etc.). Therefore this project template implements a simpler model, more intelligible for beginners, supporting only scoped translations and locale files configured comfortably in Python code.
+
+## Why exactly PostgreSQL?
+PostgreSQL seems to be the best supported DBMS for use with the latest versions of Python and its features for concurrency (asyncio), including the convenient async / await syntax.
