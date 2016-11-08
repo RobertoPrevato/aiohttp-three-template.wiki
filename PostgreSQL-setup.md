@@ -1,7 +1,7 @@
 These brief instructions explain how to install an instance of PostreSQL Server to start developing web applications using the aiohttp-three-template.
 
 ## Installing PostgreSQL
-If possible, it is recommended to install PostreSQL on a virtual machine (e.g. VirtualBox, VMWare, or Docker). When installing locally, or on a VirtualBox or VMWare virtual machine, it is recommended to follow this detailed article, providing useful information on how to install Postgres and set up a new user:
+If possible, it is recommended to install PostreSQL on a virtual machine (e.g. VirtualBox, VMWare, or Docker). When installing locally, or on a VirtualBox or VMWare virtual machine, it is recommended to follow this detailed blog post, providing useful information on how to install Postgres and set up a new user:
 [http://www.indjango.com/ubuntu-install-postgresql-and-pgadmin/](http://www.indjango.com/ubuntu-install-postgresql-and-pgadmin/).
 
 ## Optional: install pgAdmin3
