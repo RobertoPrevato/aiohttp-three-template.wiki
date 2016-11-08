@@ -14,10 +14,10 @@ A Python virtual environment is a local interpreter that allows to install depen
 pip stands for "Python installer Po" and is the commonly used package manager for Python. Installing dependencies using pip is straightforward and fast.
 
 ## System requirements
-Although installing Python is easy, third party packages sometimes may have extra requirements that are not obvious. This section lists the Windows and Linux system requirements to run the project template.
+Although installing Python is easy, third party packages sometimes have extra requirements that are not obvious. This section lists the Windows and Linux system requirements to run the project template.
 
 ### Windows
-* pycrypto requires C++ compiler for Windows
+* pycrypto requires C++ Tools for Windows (see note below)
 
 ### Ubuntu 16.04
 * the Python driver for PostreSQL fails during installation, this can be fixed by installing the following package, like described in [this StackOverflow answer](http://stackoverflow.com/a/11848811):
