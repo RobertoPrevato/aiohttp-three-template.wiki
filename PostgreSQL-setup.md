@@ -39,4 +39,4 @@ sudo /etc/init.d/postgresql restart
 ```
 
 ### Tables configuration
-Once the PostgreSQL is running and available from the host running the aiohttp development environment, the provided sql script should be run to create the initial tables, for the skeleton of authentication and authorization strategies.
+Once the PostgreSQL is running and available from the host running the aiohttp development environment, the [sql script provided in the repository](https://github.com/RobertoPrevato/aiohttp-three-template/blob/master/sql/create_tables.sql) should be executed to create the initial tables, for the skeleton of authentication and authorization strategies.
