@@ -5,6 +5,7 @@ Welcome to the aiohttp-three-template wiki!
 * [How to setup a PostgreSQL instance for development.](https://github.com/RobertoPrevato/aiohttp-three-template/wiki/PostgreSQL-setup)
 
 ## Features
+* [Application configuration file.](https://github.com/RobertoPrevato/aiohttp-three-template/wiki/Application-configuration-file)
 * [Bundling and minification of JavaScript and CSS.](https://github.com/RobertoPrevato/aiohttp-three-template/wiki/Bundling-and-minification)
 
 ## Other considerations
