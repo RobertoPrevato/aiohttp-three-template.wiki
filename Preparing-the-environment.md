@@ -10,7 +10,7 @@ To prepare the Python development environment, it is necessary to:
 * install the required packages
 
 ### Note for beginners:
-A Python virtual environment is a local interpreter that allows to install dependencies without polluting the global Python interpreter. There are different ways to create virtual environments (virtualenv; -m venv) and to install packages (pip install; easy_install), which may be confusing at the beginning. For further information about virtualenv and pip, the lecture of this detailed article is recommended: [A non-magical introduction to Pip and Virtualenv for Python beginners](http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/). In this article, the approach using **virtualenv** is described; the other approach using the **venv** module is similar, presenting only few differences.
+A Python virtual environment is a local interpreter that allows to install dependencies without polluting the global Python interpreter. There are different ways to create virtual environments (virtualenv; -m venv) and to install packages (pip install; easy_install), which may be confusing at the beginning. For further information about virtualenv and pip, the lecture of this detailed article is recommended: [A non-magical introduction to Pip and Virtualenv for Python beginners](http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/). This article describes the approach using **virtualenv**. The other approach, using the **venv** module, is similar and presents only few differences.
 pip stands for "Python installer Po" and is the commonly used package manager for Python. Installing dependencies using pip is straightforward and fast.
 
 ## System requirements
