@@ -17,7 +17,7 @@ Under Ubuntu, both files can be found under _/etc/postgresql/9.5/main_, where "9
 
 pg_hba.conf needs to be configured to allow local network connections, by adding a line like (NB: replace "10.0.0.0" with your local network ip:
 ```
-# TYPE  DATABASE    USER        IP-ADDRESS        IP-MASK           METHOD
+#TYPE   DATABASE        USER            IP-ADDRESS     IP-MASK          METHOD
 host    all             all             10.0.0.0       255.255.255.0    md5
 ```
 This step is described in this [official Ubuntu documentation page](https://help.ubuntu.com/community/PostgreSQL).
