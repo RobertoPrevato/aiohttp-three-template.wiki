@@ -1,7 +1,7 @@
 This page describes how to set up the environment, to run the aiohttp three project template.
 
 ## Python
-Unless already installed, it is necessary to install [Python >= 3.4.2](https://www.python.org/downloads). aiohttp requires the latest versions of Python because it utilizes its latest features.
+Unless already installed, it is necessary to install [Python >= 3.4.2](https://www.python.org/downloads).
 
 ## Preparing the Python environment
 To prepare the Python development environment, it is necessary to:
@@ -17,7 +17,7 @@ pip stands for "Python installer Po" and is the commonly used package manager fo
 Although installing Python is easy, third party packages sometimes have extra requirements that are not obvious. This section lists the Windows and Linux system requirements to run the project template.
 
 ### Windows
-* pycrypto requires C++ Tools for Windows (see note below)
+* pycrypto requires C++ Tools for Windows
 
 ### Ubuntu 16.04
 * the Python driver for PostreSQL fails during installation, this can be fixed by installing the following package, like described in [this StackOverflow answer](http://stackoverflow.com/a/11848811):
@@ -47,13 +47,6 @@ env\bin\pip install -r requirements.txt
 # Windows:
 env/Scripts/pip install -r requirements.txt
 ```
-**Note for Windows users**:
-
-Installing the Crypto package under Windows is a bit more complicated than in Linux, as it requires C++ tools to be installed.
-I found that the easiest way to use Crypto with Python 2.x under Windows (without C++) is to use easy_install and the package provided by voidspace.org.uk:
-```bash
-easy_install http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe
-```
 
 ## Setting up PostgreSQL
-TODO
+To use the master branch of the repository with all the provided features, an instance of PostgreSQL database server is required.
