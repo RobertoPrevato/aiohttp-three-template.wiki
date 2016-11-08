@@ -49,4 +49,4 @@ env/Scripts/pip install -r requirements.txt
 ```
 
 ## Setting up PostgreSQL
-To use the master branch of the repository with all the provided features, an instance of PostgreSQL database server is required.
+To use the master branch of the repository with all the provided features, an instance of PostgreSQL database server is required. Follow the instructions in the [dedicated wiki page](https://github.com/RobertoPrevato/aiohttp-three-template/wiki/PostgreSQL-setup) for further information.
