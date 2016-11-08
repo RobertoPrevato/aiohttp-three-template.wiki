@@ -42,10 +42,10 @@ py -3 -m venv env
 * restore dependencies, using the provided _requirements.txt_:
 ```bash
 # Linux:
-env\bin\pip install -r requirements.txt      
+env/bin/pip install -r requirements.txt      
 
 # Windows:
-env/Scripts/pip install -r requirements.txt
+env\Scripts\pip install -r requirements.txt
 ```
 
 ## Setting up PostgreSQL
