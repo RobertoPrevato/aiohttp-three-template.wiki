@@ -6,6 +6,7 @@ If possible, it is recommended to install PostreSQL on a virtual machine (e.g. V
 
 ## Optional: install pgAdmin3
 If a GUI is desired, it's recommended to install pgAdmin3.
+[![pgAdmin3](https://robertoprevato.github.io/demos/aiohttp-template/aiohttp-three-db.png)](https://robertoprevato.github.io/demos/aiohttp-template/aiohttp-three-db.png).
 
 ## When PostreSQL is installed on a dedicated machine
 These following instructions are needed only if the PostgreSQL has been installed on a host different than the development environment for the Python application.
