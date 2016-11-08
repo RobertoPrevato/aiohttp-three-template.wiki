@@ -2,7 +2,7 @@ These brief instructions explain how to install an instance of PostreSQL Server 
 
 ## Installing PostgreSQL
 If possible, it is recommended to install PostreSQL on a virtual machine (e.g. VirtualBox, VMWare, or Docker). When installing locally, or on a VirtualBox or VMWare virtual machine, it is recommended to follow this detailed blog post, providing useful information on how to install Postgres and set up a new user:
-[http://www.indjango.com/ubuntu-install-postgresql-and-pgadmin/](http://www.indjango.com/ubuntu-install-postgresql-and-pgadmin/).
+[https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04).
 
 ## Optional: install pgAdmin3
 If a GUI is desired, it's recommended to install pgAdmin3.
