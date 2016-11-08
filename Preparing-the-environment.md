@@ -30,8 +30,8 @@ apt-get install libpq-dev
 This guide explains how to prepare the Python development environment using the built-in venv module and pip.
 Assuming that the aiohttp-three-template repository was cloned in the local machine, and that Python >= 3.4.2 is installed in the host:
 
-1. open a cmd / terminal in the root folder of the cloned repository
-2. to create a virtual environment in a folder called **env**, run:
+* open a cmd / terminal in the root folder of the cloned repository
+* to create a virtual environment in a folder called **env**, run:
 ```bash
 # Linux distribution with python3 PATH name assigned to Python 3
 python3 -m venv env
@@ -39,7 +39,7 @@ python3 -m venv env
 # Windows
 py -3 -m venv env
 ```
-4. restore dependencies, using the provided _requirements.txt_:
+* restore dependencies, using the provided _requirements.txt_:
 ```bash
 # Linux:
 env\bin\pip install -r requirements.txt      
