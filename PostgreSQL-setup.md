@@ -42,7 +42,7 @@ sudo /etc/init.d/postgresql restart
 ```
 
 ### Creation of database and tables
-Once the PostgreSQL is running and available from the host running the aiohttp development environment, use the [db creation sql script](https://github.com/RobertoPrevato/aiohttp-three-template/blob/master/sql/create_db.sql) and the [tables creation script]([db creation sql script provided in the repository](https://github.com/RobertoPrevato/aiohttp-three-template/blob/master/sql/create_db.sql) provided in the repository. The tables are required for the authentication, authorization and session management strategies.
+Once the PostgreSQL is running and available from the host running the aiohttp development environment, use the [db creation sql script](https://github.com/RobertoPrevato/aiohttp-three-template/blob/master/sql/create_db.sql) and the [tables creation script](https://github.com/RobertoPrevato/aiohttp-three-template/blob/master/sql/create_db.sql) provided in the repository. The tables are required for the authentication, authorization and session management strategies included in the project template.
 
 [![pgAdmin3](https://robertoprevato.github.io/demos/aiohttp-template/aiohttp-three-db.png)](https://robertoprevato.github.io/demos/aiohttp-template/aiohttp-three-db.png).
 > pgAdmin3 screenshot after configuration
