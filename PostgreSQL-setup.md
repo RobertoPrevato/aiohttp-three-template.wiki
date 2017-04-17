@@ -11,8 +11,6 @@ If a GUI is desired, it's recommended to install pgAdmin3.
 These following instructions are needed only if the PostgreSQL has been installed on a host different than the development environment for the Python application.
 
 ### After installation
-**NOTE:** these instructions are needed only if the PostgreSQL has been installed on a host different than the development environment for the Python application.
-
 To allow remote access in the local network, two files need to be configured:
 * pg_hba.conf
 * postgresql.conf
